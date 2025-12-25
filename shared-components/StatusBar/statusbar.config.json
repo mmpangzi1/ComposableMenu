@@ -1,0 +1,28 @@
+{
+  "id": "statusbar",
+  "type": "statusbar",
+  "category": "业务组件",
+  "description": "状态栏组件",
+  "properties": [],
+  "styles": [
+    {
+      "name": "backgroundColor",
+      "type": "string",
+      "description": "状态栏背景颜色",
+      "defaultValue": "transparent"
+    },
+    {
+      "name": "height",
+      "type": "number",
+      "description": "状态栏高度",
+      "defaultValue": 44
+    },
+    {
+      "name": "paddingTop",
+      "type": "number",
+      "description": "状态栏顶部内边距",
+      "defaultValue": 0
+    }
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "menugroup",
+  "type": "menugroup",
+  "category": "菜单组件",
+  "description": "菜单组组件",
+  "properties": [
+    {
+      "name": "title",
+      "type": "string",
+      "description": "菜单组标题",
+      "defaultValue": "菜单组"
+    }
+  ],
+  "styles": [],
+  "children": {
+    "allowedTypes": ["menuitem"],
+    "max": 10
+  },
+  "version": "1.0.0"
+}

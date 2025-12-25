@@ -1,0 +1,16 @@
+{
+  "id": "userinfosection",
+  "type": "userinfosection",
+  "category": "业务组件",
+  "description": "用户信息区域组件",
+  "properties": [
+    {
+      "name": "showAvatar",
+      "type": "boolean",
+      "description": "是否显示用户头像",
+      "defaultValue": true
+    }
+  ],
+  "styles": [],
+  "version": "1.0.0"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "backgroundlayer",
+  "type": "backgroundlayer",
+  "category": "业务组件",
+  "description": "背景层组件",
+  "properties": [
+    {
+      "name": "imageUrl",
+      "type": "string",
+      "description": "背景图片URL",
+      "defaultValue": "https://s41.ax1x.com/2025/12/24/pZGYe74.png"
+    }
+  ],
+  "styles": [
+    {
+      "name":"position",
+      "type":"string",
+      "description":"背景层位置",
+      "defaultValue":"absolute"
+    },
+    {
+      "name":"top",
+      "type":"string|number",
+      "description":"背景层顶部距离",
+      "defaultValue":0
+    },
+    {
+      "name":"left",
+      "type":"string|number",
+      "description":"背景层左侧距离",
+      "defaultValue":0
+    },
+    {
+      "name": "height",
+      "type": "string|number",
+      "description": "背景层高度",
+      "defaultValue": 230
+    },
+    {
+      "name": "width",
+      "type": "string|number",
+      "description": "背景层宽度",
+      "defaultValue": "100%"
+    },
+    {
+      "name": "borderRadius",
+      "type": "number",
+      "description": "背景层圆角半径",
+      "defaultValue": 0
+    }
+  ],
+  "version": "1.0.0"
+}

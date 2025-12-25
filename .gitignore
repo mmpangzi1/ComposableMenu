@@ -1,0 +1,84 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+dist/
+build/
+
+# Misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# React Native
+*.iml
+.gradle/
+local.properties
+*.log
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/app/release/
+
+# iOS
+ios/Pods/
+ios/build/
+*.xcworkspace
+!default.xcworkspace
+
+# Expo
+.expo/
+.expo-shared/
+
+# SQLite database
+db.sqlite
+
+# Web Editor Backend
+web-editor/backend/logs/
+web-editor/backend/node_modules/
+
+# Web Editor Frontend
+web-editor/frontend/node_modules/
+web-editor/frontend/dist/
+
+# Shared Components
+shared-components/node_modules/
+
+# RN App
+rn-app/node_modules/
+rn-app/.expo/
+rn-app/.metro/
+rn-app/android/
+rn-app/ios/
+rn-app/.bundle/
+rn-app/__tests__/
+rn-app/*.log
+rn-app/.eslintcache
+rn-app/.watchmanconfig
+rn-app/metro.config.js
+rn-app/babel.config.js
+rn-app/package-lock.json
+rn-app/yarn.lock
